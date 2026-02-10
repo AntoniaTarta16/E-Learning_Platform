@@ -1,0 +1,49 @@
+.register-container {
+    height: calc(100vh - 80px); /* scade navbarul */
+    background-color: #aad9e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-box {
+    background-color: #fefefe;
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+}
+
+.register-box h1 {
+    font-family: Georgia, serif;
+    font-size: 1.6rem;
+    color: #6c6868;
+    margin-bottom: 2rem;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Georgia, serif;
+}
+
+.register-btn {
+    background-color: #1d60ac;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+    background-color: #154c8c;
+}
+
+

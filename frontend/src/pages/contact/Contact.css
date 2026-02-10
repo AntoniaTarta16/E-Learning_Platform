@@ -1,0 +1,48 @@
+.contact-container {
+    background-color: #aad9e9;
+    height: calc(100vh - 80px);
+    padding: 2rem;
+    text-align: center;
+}
+
+.contact-title {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    margin-top: 1rem;
+    margin-bottom: 6rem;
+    color: #111111;
+}
+
+.contact-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.contact-image {
+    width: 230px;
+    height: auto;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    font-family: Georgia, serif;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    font-size: 1.3rem;
+    color: #111111;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
+}

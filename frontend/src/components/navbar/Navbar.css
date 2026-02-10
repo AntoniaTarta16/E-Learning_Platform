@@ -1,0 +1,66 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111111;
+    color: white;
+    padding: 0.5rem 2rem;
+    height: 80px;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.logo-image {
+    height: 60px;
+    width: auto;
+    cursor: pointer;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.navbar-links span {
+    cursor: pointer;
+    font-weight: 500;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.navbar-links span:hover {
+    text-decoration: underline;
+}
+
+.button {
+    padding: 0.4rem 1.2rem;
+    background-color: #1d60ac;
+    color: white;
+    border: 2px solid #1d60ac;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: 'Cinzel', serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: #154c8c;
+}
+
+.chat-icon {
+    width: 50px;
+    cursor: pointer;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: auto;
+    padding-right: 1rem;
+}

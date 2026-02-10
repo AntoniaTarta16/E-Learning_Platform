@@ -1,0 +1,119 @@
+.chat-page {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    height: 100vh;
+    background-color: #aad9e9;
+    font-family: 'Cinzel', serif;
+    position: relative;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 75vh;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background-color: #c5e7f4;
+    border-radius: 10px;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    background-color: #e3f6fc;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    max-height: 70vh;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    background-color: #d7f0f7;
+}
+
+.message {
+    display: flex;
+    align-items: flex-end;
+    max-width: 70%;
+}
+
+.message.bot {
+    flex-direction: row;
+}
+
+.message.user {
+    flex-direction: row-reverse;
+    align-self: flex-end;
+}
+
+.bot-icon {
+    width: 30px;
+    height: 30px;
+    margin: 0 0.5rem;
+}
+
+.bubble {
+    background-color: #f2f2f2;
+    padding: 0.6rem 1rem;
+    border-radius: 20px;
+    font-size: 14px;
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+.message.user .bubble {
+    background-color: #a5a2f2;
+    color: white;
+}
+
+
+.input-area {
+    display: flex;
+    width: 100%;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px 0 0 20px;
+    border: 1px solid #1d60ac;
+    outline: none;
+    font-size: 16px;
+}
+
+.input-area button {
+    padding: 10px 20px;
+    border-radius: 0 20px 20px 0;
+    border: none;
+    background-color: #1d60ac;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.input-area button:hover {
+    background-color: #154a89;
+}
+
+.chat-image {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 50%;
+}
+
+.chat-image img {
+    max-width: 90%;
+    height: auto;
+}

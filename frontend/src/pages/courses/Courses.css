@@ -1,0 +1,144 @@
+.courses-wrapper {
+    display: flex;
+    background-color: #aad9e9;
+    min-height: 100vh;
+    font-family: 'Cinzel', serif;
+}
+
+.sidebar {
+    width: 250px;
+    padding: 2rem 1rem;
+    background-color: #aad9e9;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    font-size: 14px;
+}
+
+.calendar-section p {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.date-picker {
+    padding: 0.4rem;
+    border-radius: 8px;
+    border: 2px solid #1d60ac;
+    background-color: white;
+    font-family: inherit;
+    font-size: 14px;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.domains {
+    border: 2px solid #1d60ac;
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.domains p {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.domains input {
+    margin-right: 0.5rem;
+}
+
+.language-select {
+    padding: 0.4rem;
+    font-family: inherit;
+    font-size: 14px;
+    border: 2px solid #1d60ac;
+    border-radius: 8px;
+    background-color: white;
+    width: 100%;
+}
+
+.content {
+    flex: 1;
+    padding: 2rem;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.course-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.course-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    margin-top: 0.5rem;
+}
+
+.discount {
+    color: red;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.original {
+    text-decoration: line-through;
+    margin-left: 8px;
+    color: #333;
+}
+
+.valid {
+    font-size: 0.75rem;
+    color: red;
+}
+
+.normal {
+    color: #111;
+    font-weight: bold;
+}
+
+.enroll-btn {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #1d60ac;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.add-course-btn {
+    padding: 0.4rem;
+    font-family: inherit;
+    font-size: 14px;
+    border: 2px solid #1d60ac;
+    border-radius: 8px;
+    background-color: white;
+    width: 100%;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 1rem;
+}
+
+.add-course-btn:hover {
+    background-color: #e6f0fa;
+}
+
+.icon-button {
+    width: 30px;
+    cursor: pointer;
+}
+

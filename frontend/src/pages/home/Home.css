@@ -1,0 +1,24 @@
+.home-container {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 80px); /* scad înălțimea navbarului */
+    overflow: hidden;
+}
+
+.home-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-text {
+    position: absolute;
+    top: 35%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+    color: black;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+}
